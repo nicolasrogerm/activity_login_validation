@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Sistema</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div class="card">
+        <h2>Criar Conta</h2>
+        <form id="formCadastro">
+            <div class="input-group">
+                <label for="cad-nome">Nome Completo</label>
+                <input type="text" id="cad-nome" required placeholder="Ex: João Silva">
+            </div>
+            <div class="input-group">
+                <label for="cad-email">E-mail</label>
+                <input type="email" id="cad-email" required placeholder="Ex: joao@email.com">
+            </div>
+            <div class="input-group">
+                <label for="cad-senha">Senha</label>
+                <input type="password" id="cad-senha" required placeholder="Crie uma senha segura">
+            </div>
+            <div class="input-group">
+                <label for="cad-role">Nível de Acesso (Role)</label>
+                <select id="cad-role">
+                    <option value="CLIENTE">Cliente</option>
+                    <option value="GERENTE">Gerente</option>
+                    <option value="ADMIN">Administrador</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-sucesso">Cadastrar</button>
+        </form>
+        <p class="alternar-tela">Já possui conta? <a href="login.html">Voltar para o Login</a></p>
+    </div>
+</div>
+<script src="cadastro.js"></script>
+</body>
+</html>
